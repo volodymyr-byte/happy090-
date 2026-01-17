@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Привітання для Друга</title>
+    <style>
+        :root {
+            --bg-gradient: linear-gradient(to bottom, #24243e, #302b63, #0f0c29);
+            --primary: #00d2ff;
+            --accent: #ff007c;
+            --gold: #ffcc00;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: var(--bg-gradient);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .container {
+            text-align: center;
+            padding: 20px;
+            width: 100%;
+            max-width: 500px;
+            display: none; /* Всі екрани приховані */
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+        #screen-1 { display: block; } /* Показуємо тільки перший */
+
+        .birthday-img {
+            width: 100%;
+            max-width: 350px;
+            height: auto;
+            border-radius: 15px;
+            border: 3px solid rgba(255,255,255,0.3);
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        h1 { font-size: 2rem; margin-bottom: 10px; color: var(--primary); }
+        p { font-size: 1.1rem; line-height: 1.6; margin-bottom: 25px; }
+
+        .btn-group { display: flex; flex-direction: column; gap: 10px; }
+
+        .btn {
+            background: linear-gradient(45deg, #00d2ff, #3a7bd5);
+            border: none;
+            padding: 15px 20px;
+            color: white;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 12px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn-next { background: var(--accent); margin-top: 10px; }
+        .btn-gold { background: var(--gold); color: #000; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        /* Стиль для аудіо-плеєра */
+        audio {
+            margin-top: 20px;
+            filter: invert(100%);
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="screen-1" class="container">
+        <img src="1.jpg" class="birthday-img">
+        <h1>пепе шнейне ватафа нахуй!</h1>
+        <p>від всього підрозділу відвідувачів тонета ,всього універа, Петра Порошенка, моєї прабаби Калини, ,Арнолльда швайцнігера, тьоті Галі з сусіднього під'їзду, а також від Дениса(не пам'ятаю прізвища)?</p>
+        <button class="btn btn-next" onclick="next(2)">прийми вітання! →</button>
+    </div>
+
+    <div id="screen-2" class="container">
+        <h1>так я тобі скоро на пенсію, тут зібрані всі сайти якими користується мій дідо</h1>
+        <div class="btn-group">
+            <a href="https://inter.ua/ua/playlist/sk" target="_blank" class="btn">політика</a>
+            <a href="https://ok.ru/" target="_blank" class="btn">список померлих</a>
+            <a href="pinkmoo.dar.v.ua
+https://pinkmoo.dar.v.ua/articles/jak-zaminiti-prozhektor.html" target="_blank" class="btn">якась хуйня</a>
+            <a href="https://pl.pornhub.com/" target="_blank" class="btn">щоб тиск не падав</a>
+            <a href="https://www.instagram.com/bagriy_volodia?igsh=OTZhZzNzazg2azhk" target="_blank" class="btn">ремонт телефону</a>
+        </div>
+        <button class="btn btn-next" onclick="next(3)"> далі →</button>
+    </div>
+
+    <div id="screen-3" class="container">
+        <img src="2.jpg" class="birthday-img">
+        <h1>щоб ти завжди був ..... цей ... як воно.... блять......гортай далі там поймеш</h1>
+        
+        <button class="btn btn-next" onclick="next(4)">Далі →</button>
+    </div>
+
+    <div id="screen-4" class="container">
+        <img src="22.webp" class="birthday-img">
+        <h1>бля... не то</h1>
+        
+        <button class="btn btn-next" onclick="next(5)">Продовжити →</button>
+    </div>
+
+    <div id="screen-5" class="container">
+        <img src="4.jpg" class="birthday-img">
+        <h1>ооо ебать Павло</h1>
+        
+        <button class="btn btn-next" onclick="next(6)">Ще трошки →</button>
+    </div>
+
+    <div id="screen-6" class="container">
+        <img src="3.jpg" class="birthday-img">
+        <h1>ебать, це шо за красавчіки😍😍</h1>
+        <button class="btn btn-next" onclick="next(7)">dali →</button>
+    </div>
+
+    <div id="screen-7" class="container">
+        
+        <img src="7.jpg" class="birthday-img">
+        <p>"цей контент заборонено дітям, вагітними а також люд...", а блять тобі ж 18 боє</p>
+        <audio controls>
+            <source src="re.mp3" type="audio/mpeg">
+            Ваш браузер не підтримує аудіо.
+        </audio>
+        <br>
+        <button class="btn btn-next" onclick="next(8)">І нарешті... →</button>
+    </div>
+
+    <div id="screen-8" class="container">
+        <h1 style="font-size: 3rem;">🎉 ахахахах,бляя,шо за пздц,крч вітаємо з 18🥳🥳 🎉</h1>
+        <img src="er.jpg" class="birthday-img" style="max-width: 700px; width: 200%;">
+        <p>коли бухать?</p>
+        <button class="btn btn-gold" onclick="location.reload()">Переглянути ще раз ↺</button>
+    </div>
+
+    <script>
+        function next(num) {
+            // Ховаємо всі контейнери
+            document.querySelectorAll('.container').forEach(div => div.style.display = 'none');
+            // Показуємо потрібний
+            document.getElementById('screen-' + num).style.display = 'block';
+            // Скрол вгору, якщо сторінка довга
+            window.scrollTo(0, 0);
+        }
+    </script>
+</body>
+</html>
